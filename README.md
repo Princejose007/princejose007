@@ -8,7 +8,6 @@
   />
 </p>
 
-<h2 align="center">Hello, I'm Prince Jose 👋</h2>
 
 <p align="center">
   MCA Student | Developer | Machine Learning Enthusiast
