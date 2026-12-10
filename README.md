@@ -1,17 +1,28 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================================================= -->
+<!--                 PRINCE JOSE                       -->
+<!--              GITHUB PROFILE README                -->
+<!-- ================================================= -->
+
+<!-- HEADER -->
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:172B45,100:263F60&height=190&section=header&text=Prince%20Jose&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Machine%20Learning%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
 
-<a href="https://github.com/Princejose007">
-  <img src="https://komarev.com/ghpvc/?username=Princejose007&label=PROFILE%20VIEWS&color=263F60&style=flat-square" />
-</a>
-
 </div>
 
-<!-- ================= INTRODUCTION ================= -->
+<!-- JAPANESE SAKURA RAILWAY ANIMATION -->
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
+    width="100%"
+    alt="Japanese Sakura Railway – Animated Pixel Art"
+  />
+</p>
+
+<!-- INTRODUCTION -->
 
 <h2 align="center">Hello, I'm Prince Jose 👋</h2>
 
@@ -26,7 +37,9 @@
 
 ---
 
-### 👨‍💻 About Me
+<!-- ABOUT ME -->
+
+## 👨‍💻 About Me
 
 - 🎓 MCA Student at Nirmala College.
 - 💻 Junior Developer at Amirs Production House, Thrissur.
@@ -39,33 +52,35 @@
 
 ---
 
-### 🛠️ Technologies & Tools
+<!-- TECHNOLOGIES -->
 
-#### Programming Languages
+## 🛠️ Technologies & Tools
+
+### Programming Languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
 </p>
 
-#### Frameworks & Libraries
+### Frameworks & Libraries
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=django,react,vite,tailwind" />
 </p>
 
-#### Database & Backend
+### Database & Backend
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
 </p>
 
-#### Tools & Platforms
+### Tools & Platforms
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,postman" />
 </p>
 
-#### Currently Exploring
+### Currently Exploring
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker" />
@@ -73,7 +88,9 @@
 
 ---
 
-### 🚀 Featured Projects
+<!-- PROJECTS -->
+
+## 🚀 Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -82,11 +99,13 @@
 | ShopCart | E-commerce application | Python, Django, SQLite |
 | IR Object Detection | ESP32-based object detection and buzzer alert system | ESP32, C++ |
 
-> These are project descriptions; visit my repositories for available source code.
+> Explore my GitHub repositories for available project source code.
 
 ---
 
-### 📊 GitHub Statistics
+<!-- GITHUB STATISTICS -->
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -94,7 +113,7 @@
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Princejose007&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Princejose007&theme=tokyonight&hide_border=true" />
 
@@ -102,7 +121,9 @@
 
 ---
 
-### 📈 Contribution Activity
+<!-- CONTRIBUTION ACTIVITY -->
+
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -112,7 +133,9 @@
 
 ---
 
-### 🎯 Current Goals
+<!-- CURRENT GOALS -->
+
+## 🎯 Current Goals
 
 - Strengthen my Machine Learning fundamentals.
 - Build real-world Python and Django applications.
@@ -122,7 +145,9 @@
 
 ---
 
-### 🤝 Connect With Me
+<!-- CONNECT -->
+
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -138,9 +163,11 @@
 
 ---
 
+<!-- FOOTER -->
+
 <div align="center">
 
-### "Learn. Build. Improve. Repeat."
+<h3>"Learn. Build. Improve. Repeat."</h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:263F60,50:172B45,100:090D18&height=100&section=footer" width="100%" />
 
