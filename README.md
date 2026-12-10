@@ -12,15 +12,7 @@
 
 </div>
 
-<!-- JAPANESE SAKURA RAILWAY ANIMATION -->
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
-    width="100%"
-    alt="Japanese Sakura Railway – Animated Pixel Art"
-  />
-</p>
 
 <!-- INTRODUCTION -->
 
@@ -172,3 +164,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:263F60,50:172B45,100:090D18&height=100&section=footer" width="100%" />
 
 </div>
+<!-- JAPANESE SAKURA RAILWAY ANIMATION -->
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
+    width="100%"
+    alt="Japanese Sakura Railway – Animated Pixel Art"
+  />
+</p>
