@@ -8,15 +8,6 @@
   />
 </p>
 
-<!-- Japanese Sakura Railway Animation -->
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
-    width="100%"
-    alt="Japanese Sakura Railway – Animated Pixel Art"
-  />
-</p>
-
 <h2 align="center">Hello, I'm Prince Jose 👋</h2>
 
 <p align="center">
@@ -43,21 +34,25 @@
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
 </p>
 
 ### Web Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,django,tailwind" />
 </p>
 
 ### Database & Backend
+
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
 </p>
 
 ### Tools & Platforms
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
 </p>
@@ -67,15 +62,19 @@
 ## 🚀 Featured Projects
 
 ### Employee Management System (EMS)
+
 An internal employee management system developed for Amirs Production House.
 
 ### Job Portal
+
 A job portal project focused on connecting job seekers and employers.
 
 ### ShopCart
+
 An e-commerce application developed using Django.
 
 ### ESP32 IR Object Detection System
+
 An embedded systems project using an ESP32, IR sensor, and buzzer.
 
 ---
