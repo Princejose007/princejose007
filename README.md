@@ -72,9 +72,7 @@ A job portal project focused on connecting job seekers and employers.
 
 An e-commerce application developed using Django.
 
-**ESP32 IR Object Detection System**
 
-An embedded systems project using ESP32, IR sensor, and buzzer.
 
 ---
 
