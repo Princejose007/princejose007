@@ -1,175 +1,143 @@
 
-<!-- ================================================= -->
-<!--                 PRINCE JOSE                       -->
-<!--              GITHUB PROFILE README                -->
-<!-- ================================================= -->
-
-<!-- HEADER -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:172B45,100:263F60&height=190&section=header&text=Prince%20Jose&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Machine%20Learning%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
-
-</div>
-
-
-
-<!-- INTRODUCTION -->
-
-<h2 align="center">Hello, I'm Prince Jose 👋</h2>
-
+<!-- Profile Background Banner -->
 <p align="center">
-  <b>Developer | Python | Django | React | Machine Learning</b>
+  <img
+    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/background.svg"
+    width="100%"
+    alt="Prince Jose - Developer and Machine Learning Enthusiast"
+  />
 </p>
 
-<p align="center">
-  Building useful applications, exploring intelligent systems,
-  and continuously learning new technologies.
-</p>
-
----
-
-<!-- ABOUT ME -->
-
-## 👨‍💻 About Me
-
-- 🎓 MCA Student at Nirmala College.
-- 💻 Junior Developer at Amirs Production House, Thrissur.
-- 🐍 Interested in Python, Django and Backend Development.
-- ⚛️ Building modern web applications with React.
-- 🤖 Exploring Machine Learning and Artificial Intelligence.
-- 🗄️ Experienced with databases, hosting and deployment.
-- 🌱 Currently improving my skills in Machine Learning and MLOps.
-- 📍 Based in Thrissur, Kerala, India.
-
----
-
-<!-- TECHNOLOGIES -->
-
-## 🛠️ Technologies & Tools
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
-</p>
-
-### Frameworks & Libraries
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,react,vite,tailwind" />
-</p>
-
-### Database & Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
-</p>
-
-### Tools & Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,postman" />
-</p>
-
-### Currently Exploring
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker" />
-</p>
-
----
-
-<!-- PROJECTS -->
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Employee Management System | Internal employee, attendance and task management platform | React, Supabase |
-| Job Portal | Job recruitment and discovery platform | React, TypeScript, Node.js |
-| ShopCart | E-commerce application | Python, Django, SQLite |
-| IR Object Detection | ESP32-based object detection and buzzer alert system | ESP32, C++ |
-
-> Explore my GitHub repositories for available project source code.
-
----
-
-<!-- GITHUB STATISTICS -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Princejose007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Princejose007&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=Princejose007&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<!-- CONTRIBUTION ACTIVITY -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Princejose007&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<!-- CURRENT GOALS -->
-
-## 🎯 Current Goals
-
-- Strengthen my Machine Learning fundamentals.
-- Build real-world Python and Django applications.
-- Improve React and full-stack development skills.
-- Learn MLOps and production ML workflows.
-- Contribute to open-source projects.
-
----
-
-<!-- CONNECT -->
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Princejose007">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/prijose">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<!-- FOOTER -->
-
-<div align="center">
-
-<h3>"Learn. Build. Improve. Repeat."</h3>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263F60,50:172B45,100:090D18&height=100&section=footer" width="100%" />
-
-</div>
-<!-- JAPANESE SAKURA RAILWAY ANIMATION -->
-
+<!-- Japanese Sakura Railway Animation -->
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
     width="100%"
     alt="Japanese Sakura Railway – Animated Pixel Art"
   />
+</p>
+
+<h2 align="center">Hello, I'm Prince Jose 👋</h2>
+
+<p align="center">
+  MCA Student | Developer | Machine Learning Enthusiast
+</p>
+
+<p align="center">
+  Building practical applications, exploring AI/ML, and turning ideas into useful software.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 MCA student at Nirmala College.
+- 💼 Jr. Developer at Amirs Production House, Thrissur.
+- 🐍 Python Django Trainee at Spectrum Softech Solutions.
+- 🤖 Interested in Machine Learning, Artificial Intelligence, and NLP.
+- 🌱 Currently improving my skills in software development and ML.
+- 📍 Thrissur, Kerala, India.
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,django,tailwind" />
+</p>
+
+### Database & Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### Employee Management System (EMS)
+An internal employee management system developed for Amirs Production House.
+
+### Job Portal
+A job portal project focused on connecting job seekers and employers.
+
+### ShopCart
+An e-commerce application developed using Django.
+
+### ESP32 IR Object Detection System
+An embedded systems project using an ESP32, IR sensor, and buzzer.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Princejose007&show_icons=true&hide_border=true&theme=default"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Princejose007&layout=compact&hide_border=true&theme=default"
+    height="165"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Princejose007&theme=default&hide_border=true"
+    width="70%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Princejose007&bg_color=ffffff&color=333333&line=2563eb&point=555555&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
+</p>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthen my Machine Learning fundamentals.
+- Learn Deep Learning and Natural Language Processing.
+- Improve my Python and Django development skills.
+- Build practical AI-powered applications.
+- Develop and deploy real-world software projects.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Princejose007">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/prijose">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
 </p>
