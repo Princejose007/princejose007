@@ -137,3 +137,11 @@ An e-commerce application developed using Django.
 <p align="center">
   Thanks for visiting my profile! ⭐
 </p>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
+    width="100%"
+    alt="Japanese Sakura Railway – Animated Pixel Art"
+  />
+</p>
