@@ -176,3 +176,12 @@ Python Django • AI & ML Enthusiast • Full Stack • Lifelong Learner
 <p align="center">
 ⭐ If you like my work, consider giving a star to my repositories!
 </p>
+
+<!-- Japanese Sakura Railway Animation -->
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
+    width="100%"
+    alt="Japanese Sakura Railway – Animated Pixel Art"
+  />
+</p>
