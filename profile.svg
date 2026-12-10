@@ -1,0 +1,156 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="2200" viewBox="0 0 1200 2200">
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none"
+            stroke="#D8D8D3" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="2200" fill="#FAFAF8"/>
+  <rect width="1200" height="2200" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#242424">
+
+    <!-- Header -->
+    <text x="600" y="135" text-anchor="middle"
+          font-size="64" font-weight="bold">PRINCE JOSE</text>
+    <text x="600" y="185" text-anchor="middle"
+          font-size="22" letter-spacing="4" fill="#666">
+      DEVELOPER • MACHINE LEARNING ENTHUSIAST
+    </text>
+    <path d="M450 220H750" stroke="#999" stroke-width="1"/>
+
+    <!-- Introduction -->
+    <text x="100" y="310" font-size="34" font-weight="bold">
+      ABOUT ME
+    </text>
+    <text x="100" y="365" font-size="21">
+      MCA Student at Nirmala College
+    </text>
+    <text x="100" y="405" font-size="21">
+      Jr. Developer at Amirs Production House, Thrissur
+    </text>
+    <text x="100" y="445" font-size="21">
+      Python Django Trainee at Spectrum Softech Solutions
+    </text>
+    <text x="100" y="485" font-size="21">
+      Interested in AI, Machine Learning and NLP
+    </text>
+    <text x="100" y="525" font-size="21">
+      Location: Thrissur, Kerala, India
+    </text>
+
+    <path d="M100 570H1100" stroke="#D0D0CA"/>
+
+    <!-- Skills -->
+    <text x="100" y="635" font-size="34" font-weight="bold">
+      TECHNOLOGIES &amp; TOOLS
+    </text>
+
+    <text x="100" y="700" font-size="23" font-weight="bold">
+      Programming Languages
+    </text>
+    <text x="100" y="742" font-size="21" fill="#555">
+      Python  •  Java  •  C  •  JavaScript  •  TypeScript
+    </text>
+
+    <text x="100" y="810" font-size="23" font-weight="bold">
+      Web Development
+    </text>
+    <text x="100" y="852" font-size="21" fill="#555">
+      HTML  •  CSS  •  React  •  Django  •  Tailwind CSS
+    </text>
+
+    <text x="100" y="920" font-size="23" font-weight="bold">
+      Database &amp; Backend
+    </text>
+    <text x="100" y="962" font-size="21" fill="#555">
+      MySQL  •  SQLite  •  Supabase
+    </text>
+
+    <text x="100" y="1030" font-size="23" font-weight="bold">
+      Tools &amp; Platforms
+    </text>
+    <text x="100" y="1072" font-size="21" fill="#555">
+      Git  •  GitHub  •  VS Code  •  Vercel  •  Linux
+    </text>
+
+    <path d="M100 1120H1100" stroke="#D0D0CA"/>
+
+    <!-- Projects -->
+    <text x="100" y="1185" font-size="34" font-weight="bold">
+      FEATURED PROJECTS
+    </text>
+
+    <text x="100" y="1250" font-size="24" font-weight="bold">
+      01 — Employee Management System
+    </text>
+    <text x="100" y="1290" font-size="19" fill="#555">
+      Internal employee management system for Amirs Production House.
+    </text>
+
+    <text x="100" y="1360" font-size="24" font-weight="bold">
+      02 — Job Portal
+    </text>
+    <text x="100" y="1400" font-size="19" fill="#555">
+      A platform connecting job seekers and employers.
+    </text>
+
+    <text x="100" y="1470" font-size="24" font-weight="bold">
+      03 — ShopCart
+    </text>
+    <text x="100" y="1510" font-size="19" fill="#555">
+      E-commerce application developed using Django.
+    </text>
+
+    <text x="100" y="1580" font-size="24" font-weight="bold">
+      04 — ESP32 IR Object Detection
+    </text>
+    <text x="100" y="1620" font-size="19" fill="#555">
+      Embedded project using ESP32, IR sensor and buzzer.
+    </text>
+
+    <path d="M100 1670H1100" stroke="#D0D0CA"/>
+
+    <!-- Goals -->
+    <text x="100" y="1735" font-size="34" font-weight="bold">
+      CURRENT GOALS
+    </text>
+    <text x="100" y="1795" font-size="21">
+      • Strengthen Machine Learning fundamentals
+    </text>
+    <text x="100" y="1835" font-size="21">
+      • Learn Deep Learning and NLP
+    </text>
+    <text x="100" y="1875" font-size="21">
+      • Build practical AI-powered applications
+    </text>
+    <text x="100" y="1915" font-size="21">
+      • Develop and deploy real-world software
+    </text>
+
+    <path d="M100 1960H1100" stroke="#D0D0CA"/>
+
+    <!-- Contact -->
+    <text x="600" y="2030" text-anchor="middle"
+          font-size="32" font-weight="bold">
+      LET'S CONNECT
+    </text>
+    <text x="600" y="2080" text-anchor="middle"
+          font-size="21" fill="#555">
+      GitHub: github.com/Princejose007
+    </text>
+    <text x="600" y="2120" text-anchor="middle"
+          font-size="21" fill="#555">
+      LinkedIn: linkedin.com/in/prijose
+    </text>
+    <text x="600" y="2170" text-anchor="middle"
+          font-size="18" fill="#777">
+      THANKS FOR VISITING MY PROFILE
+    </text>
+
+  </g>
+</svg>
