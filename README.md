@@ -1,187 +1,147 @@
-<!-- ========================================= -->
-<!--            GITHUB PROFILE README          -->
-<!-- ========================================= -->
 
-<h1 align="center">
-  Hi 👋, I'm <span style="color:#4F46E5;">Prince Jose</span>
-</h1>
+<!-- ================= HEADER ================= -->
 
-<h3 align="center">
-Python Django • AI & ML Enthusiast • Full Stack • Lifelong Learner 
-</h3>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=4F46E5&center=true&vCenter=true&width=700&lines=Backend+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Scalable+Applications;Always+Learning+Something+New+🚀" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:172B45,100:263F60&height=190&section=header&text=Prince%20Jose&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Machine%20Learning%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
 
----
-
-<img align="right" width="340" src="YOUR_PROFILE_IMAGE_URL" />
-
-# 👨‍💻 About Me
-
-🎓 **B.Sc Computer Science**  
-📍 Kerala, India 🇮🇳
-
-💡 Passionate about
-
-- Full Stack Development
-- Artificial Intelligence
-- Machine Learning
-- Web Development
-- Open Source
-
-🌱 Currently Learning
-
-- FastAPI
-- MERN Stack
-- AI Agents
-- System Design
-
-🎯 Goal
-
-> Build impactful software powered by AI.
-
----
-
-# 🚀 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
-</p>
-
-### AI / ML
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,docker,npm" />
-</p>
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=princejose007&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princejose007&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=princejose007&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=princejose007&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=princejose007&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/prince-jose-9474b3253">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://github.com/Princejose007">
+  <img src="https://komarev.com/ghpvc/?username=Princejose007&label=PROFILE%20VIEWS&color=263F60&style=flat-square" />
 </a>
 
-<a href="mailto:princejose2004@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+</div>
 
-<a href="https://www.instagram.com/_prince__jose__/">
-<img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
+<!-- ================= INTRODUCTION ================= -->
 
-<a href="https://t.me/princejose007">
-<img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" width="48"/>
-</a>
+<h2 align="center">Hello, I'm Prince Jose 👋</h2>
 
-<a href="https://huggingface.co/princejose007">
-<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="48"/>
-</a>
+<p align="center">
+  <b>Developer | Python | Django | React | Machine Learning</b>
+</p>
 
-<a href="https://www.kaggle.com/princejose007">
-<img src="https://cdn.iconscout.com/icon/free/png-256/free-kaggle-3521529-2945028.png" width="48"/>
-</a>
-
+<p align="center">
+  Building useful applications, exploring intelligent systems,
+  and continuously learning new technologies.
 </p>
 
 ---
 
-# 💬 Favorite Quote
+### 👨‍💻 About Me
 
-> **"It always seems impossible until it's done."**  
-> — Nelson Mandela
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=princejose007&label=Profile+Views&color=4F46E5&style=for-the-badge"/>
-
-</p>
+- 🎓 MCA Student at Nirmala College.
+- 💻 Junior Developer at Amirs Production House, Thrissur.
+- 🐍 Interested in Python, Django and Backend Development.
+- ⚛️ Building modern web applications with React.
+- 🤖 Exploring Machine Learning and Artificial Intelligence.
+- 🗄️ Experienced with databases, hosting and deployment.
+- 🌱 Currently improving my skills in Machine Learning and MLOps.
+- 📍 Based in Thrissur, Kerala, India.
 
 ---
 
-<p align="center">
-⭐ If you like my work, consider giving a star to my repositories!
+### 🛠️ Technologies & Tools
+
+#### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
 </p>
 
-<!-- Japanese Sakura Railway Animation -->
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Princejose007/Princejose007/main/railway.gif"
-    width="100%"
-    alt="Japanese Sakura Railway – Animated Pixel Art"
-  />
+#### Frameworks & Libraries
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,react,vite,tailwind" />
 </p>
+
+#### Database & Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
+</p>
+
+#### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,postman" />
+</p>
+
+#### Currently Exploring
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Employee Management System | Internal employee, attendance and task management platform | React, Supabase |
+| Job Portal | Job recruitment and discovery platform | React, TypeScript, Node.js |
+| ShopCart | E-commerce application | Python, Django, SQLite |
+| IR Object Detection | ESP32-based object detection and buzzer alert system | ESP32, C++ |
+
+> These are project descriptions; visit my repositories for available source code.
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Princejose007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Princejose007&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Princejose007&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Princejose007&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+### 🎯 Current Goals
+
+- Strengthen my Machine Learning fundamentals.
+- Build real-world Python and Django applications.
+- Improve React and full-stack development skills.
+- Learn MLOps and production ML workflows.
+- Contribute to open-source projects.
+
+---
+
+### 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Princejose007">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/prijose">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### "Learn. Build. Improve. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263F60,50:172B45,100:090D18&height=100&section=footer" width="100%" />
+
+</div>
